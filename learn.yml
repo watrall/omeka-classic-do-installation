@@ -1,0 +1,18 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: Install Omeka Classic on DigitalOcean
+description: Install Omeka Classic, a free platform for publishing a single collections site, on your own
+  cloud server. Written for people with little or no server experience.
+topics:
+  - collections
+tools:
+  - DigitalOcean
+  - Omeka Classic
+difficulty: Beginner
+duration: About 2 hours
+note: This tutorial lists an older PHP range. Check the current Omeka Classic requirements before installing.
+noteUrl: https://omeka.org/classic/docs/Installation/System_Requirements/
+license:
+  name: CC0 1.0
+  path: LICENSE
+anchors:
+  "#step-12-make-apache-serve-omeka-classic-from-your-ip-or-domain": "#step-12-configure-apache-for-omeka-classic"
