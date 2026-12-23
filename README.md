@@ -151,6 +151,8 @@ sudo systemctl enable --now apache2
 
 Check in your browser: `http://YOUR_SERVER_IP` should show the Apache default page.
 
+![Apache2 Default Page in a browser, with the heading It works!](images/apache-default-page.png)
+
 **Why.** Apache serves web pages to visitors.
 
 ---
@@ -213,7 +215,8 @@ sudo mkdir -p /var/www/omeka
 sudo chown $USER:$USER /var/www/omeka
 cd /var/www/omeka
 
-wget https://github.com/omeka/Omeka/releases/latest/download/omeka.zip
+sudo apt install -y unzip
+wget -O omeka.zip https://github.com/omeka/Omeka/releases/download/v3.2.2/omeka-3.2.2.zip
 unzip omeka.zip
 shopt -s dotglob
 mv omeka-*/* .
@@ -306,6 +309,16 @@ Fill in:
 - Email  
 - Site title  
 
+![Omeka Classic installer with fields for the superuser account and site settings](images/omeka-classic-installer.png)
+
+When it finishes, open the admin dashboard to start adding items:
+
+![Omeka Classic dashboard with buttons to add a new item and a new collection](images/omeka-classic-dashboard.png)
+
+Your public site is live too, and empty for now:
+
+![New Omeka Classic public site with the message No recent items available](images/omeka-classic-public-site.png)
+
 **Why.** This step initializes Omeka Classic, sets up the database tables, and creates your first admin user.
 
 ---
@@ -350,7 +363,8 @@ sudo mysql -e "CREATE DATABASE omeka; CREATE USER 'omekauser'@'localhost' IDENTI
 
 # Download Omeka Classic
 cd /var/www && sudo mkdir omeka && sudo chown $USER:$USER omeka && cd omeka
-wget https://github.com/omeka/Omeka/releases/latest/download/omeka.zip
+sudo apt install -y unzip
+wget -O omeka.zip https://github.com/omeka/Omeka/releases/download/v3.2.2/omeka-3.2.2.zip
 unzip omeka.zip && shopt -s dotglob && mv omeka-*/* . && rm -rf omeka-* omeka.zip
 ```
 
